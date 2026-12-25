@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" width="1000" height="620">
+  <defs><mask id="cut" maskUnits="userSpaceOnUse" x="0" y="0" width="1000" height="620"><rect width="1000" height="620" fill="#fff"/>
+    <text x="612" y="500" text-anchor="middle" font-family="Zilla Slab" font-weight="700" font-size="400" fill="#000" stroke="#000" stroke-width="26" stroke-linejoin="round">P</text></mask></defs>
+  <text x="400" y="440" text-anchor="middle" font-family="Zilla Slab" font-weight="700" font-size="400" fill="#f1ebe0" mask="url(#cut)">R</text>
+  <text x="612" y="500" text-anchor="middle" font-family="Zilla Slab" font-weight="700" font-size="400" fill="#9a5a2e">P</text>
+  <path d="M250 560 H750" stroke="#f1ebe0" stroke-width="6" stroke-dasharray="18 10" stroke-linecap="round"/>
+</svg>

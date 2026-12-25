@@ -1,0 +1,21 @@
+Photo textures used for the Timber and Green Leaf camo patterns.
+
+All from ambientCG (https://ambientcg.com), released under CC0 1.0 Universal:
+free to use for any purpose, including on products for sale, with no credit required.
+
+leaves-dry.png    LeafSet030  (color + opacity combined, resized)
+leaves-beech.png  LeafSet024
+leaves-long.png   LeafSet022
+leaves-maple.png  LeafSet029
+floor-dry.jpg     ScatteredLeaves009
+bark-grey.jpg     Bark014
+bark-moss.jpg     Bark016
+
+Downloaded 2026-12-12. For the factory print file, the same assets are available at 2K-8K on ambientCG.
+
+Real-photo camos (added 2026-12-13), each a whole seamless photo used as the pattern:
+photo-leaves-green.jpg  ScatteredLeaves008 (ambientCG, CC0), tinted greener   -> Green Leaf Camo
+photo-leaves-dry.jpg    dry_decay_leaves (Poly Haven, polyhaven.com, CC0)     -> Dry Leaf Camo
+photo-bark-brown.jpg    bark_willow_02 (Poly Haven, CC0)                      -> Timber Camo
+photo-bark-gray.jpg     tree_bark_03 (Poly Haven, CC0)                        -> Gray Bark Camo
+Poly Haven assets are also CC0: free for any use, including products for sale. Up to 8K versions are on both sites.

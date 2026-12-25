@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="24 28 352 264" width="704" height="528">
+  <!-- RusticPatch full logo for dark backgrounds. -->
+  <defs>
+    <pattern id="d-h" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><line x1="0" y1="0" x2="0" y2="4" stroke="#c9a47e" stroke-width="1.2"/></pattern>
+    <pattern id="d-hl" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><line x1="0" y1="0" x2="0" y2="5" stroke="#c9a47e" stroke-width="0.7"/></pattern>
+    <path id="d-pine" d="M0 -60 L-3 -52 L-1 -52 L-6 -44 L-3 -44 L-9 -35 L-4 -36 L-11 -26 L-5 -27 L-14 -16 L-6 -17 L-17 -5 L-7 -6 L-20 6 L-2 4 L-2 12 L2 12 L2 4 L20 6 L7 -6 L17 -5 L6 -17 L14 -16 L5 -27 L11 -26 L4 -36 L9 -35 L3 -44 L6 -44 L1 -52 L3 -52 Z"/>
+  </defs>
+  <g stroke="#c9a47e" stroke-width="2" stroke-linecap="round"><path d="M300 56 V46 M300 108 V118 M274 82 H264 M326 82 H336 M282 64 L275 57 M318 64 L325 57 M282 100 L275 107 M318 100 L325 107"/></g>
+  <circle cx="300" cy="82" r="15" fill="#c9a47e"/>
+  <path d="M60 200 L104 150 L122 166 L150 136 L170 152 L196 128 L214 146 L250 118 L280 150 L300 140 L344 200 Z" fill="#2a2621" stroke="#f1ebe0" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M104 150 L112 200 L122 166 Z M196 128 L204 200 L214 146 Z M250 118 L262 200 L280 150 Z M300 140 L314 200 L344 200 Z" fill="url(#d-hl)"/>
+  <path d="M70 200 L150 84 L184 126 L230 62 L330 200 Z" fill="#1e1b17" stroke="#f1ebe0" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M230 62 L238 110 L226 150 L250 200 L330 200 Z M150 84 L158 130 L150 200 L176 200 L184 126 Z" fill="url(#d-h)"/>
+  <path d="M150 84 L140 112 L146 128 L132 160 M230 62 L218 96 L224 116 L206 156 L212 180 M190 140 L198 160 M118 150 L112 168 M262 120 L270 132 M282 150 L292 164" fill="none" stroke="#f1ebe0" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M230 62 L216 82 L225 79 L231 89 L238 80 L246 85 Z M150 84 L142 96 L149 94 L153 101 L158 95 Z" fill="#f1ebe0" stroke="#f1ebe0" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M248 52 q4 -4 8 0 q4 -4 8 0 M268 40 q3 -3 6 0 q3 -3 6 0" fill="none" stroke="#f1ebe0" stroke-width="1.6" stroke-linecap="round"/>
+  <g fill="#55705d"><use href="#d-pine" transform="translate(140 204) scale(.55)"/><use href="#d-pine" transform="translate(154 206) scale(.45)"/><use href="#d-pine" transform="translate(286 204) scale(.6)"/><use href="#d-pine" transform="translate(270 206) scale(.45)"/></g>
+  <g fill="#7f9b86"><use href="#d-pine" transform="translate(84 206) scale(1.1)"/><use href="#d-pine" transform="translate(102 208) scale(1.45)"/><use href="#d-pine" transform="translate(124 210) scale(.85)"/><use href="#d-pine" transform="translate(304 208) scale(1.2)"/><use href="#d-pine" transform="translate(326 210) scale(.9)"/></g>  <path d="M84 222 H34 L48 240 L34 258 H84 Z M316 222 H366 L352 240 L366 258 H316 Z" fill="#6e3f1f"/>
+  <path d="M84 250 L84 258 L70 250 Z M316 250 L316 258 L330 250 Z" fill="#4a2a14"/>
+  <path d="M70 210 H330 V250 H70 Z" fill="#9a5a2e"/>
+  <path d="M76 216 H324 M76 244 H324" stroke="#f1ebe0" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="200" y="240" text-anchor="middle" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-weight="800" font-size="30" letter-spacing="6" fill="#f1ebe0">RUSTICPATCH</text>
+  <text x="200" y="282" text-anchor="middle" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-weight="600" font-size="16" letter-spacing="9" fill="#c9a47e">DESIGNS</text>
+  <path d="M96 276 H134 M266 276 H304" stroke="#c9a47e" stroke-width="1.5"/></svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="52 50 296 180" width="592" height="360">
+  <!-- RusticPatch "Middle Ground" mark, one color, no shading lines (for small sizes like the browser tab). -->
+  <defs><path id="pine" d="M0 -60 L-3 -52 L-1 -52 L-6 -44 L-3 -44 L-9 -35 L-4 -36 L-11 -26 L-5 -27 L-14 -16 L-6 -17 L-17 -5 L-7 -6 L-20 6 L-2 4 L-2 12 L2 12 L2 4 L20 6 L7 -6 L17 -5 L6 -17 L14 -16 L5 -27 L11 -26 L4 -36 L9 -35 L3 -44 L6 -44 L1 -52 L3 -52 Z"/></defs>
+  <path d="M70 200 L150 84 L184 126 L230 62 L330 200 Z" fill="none" stroke="#1e1b17" stroke-width="14" stroke-linejoin="round"/>
+  <path d="M230 62 L250 200 L330 200 Z" fill="#1e1b17"/>
+  <circle cx="300" cy="82" r="20" fill="#1e1b17"/>
+  <g fill="#1e1b17"><use href="#pine" transform="translate(100 206) scale(1.6)"/><use href="#pine" transform="translate(306 208) scale(1.2)"/></g>
+  <path d="M58 220 H342" stroke="#1e1b17" stroke-width="14" stroke-linecap="round"/>
+</svg>

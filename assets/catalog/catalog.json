@@ -1,0 +1,112 @@
+[
+  {
+    "id": "the-trailhead",
+    "name": "The Trailhead",
+    "desc": "Forest green and khaki with a leather patch",
+    "price": 48,
+    "image": "assets/catalog/the-trailhead.png",
+    "design": {
+      "colors": {
+        "front": "forest",
+        "sides": "forest",
+        "uppers": "khaki",
+        "backPanels": "khaki",
+        "brim": "forest",
+        "underbrim": "khaki",
+        "button": "khaki",
+        "stitching": "khaki",
+        "lining": "black",
+        "strap": "forest"
+      },
+      "deco": {
+        "front": {
+          "text": "RUSTIC\nPATCH",
+          "font": "block",
+          "thread": "white",
+          "size": 0.75,
+          "offX": 0,
+          "offY": 0,
+          "finish": "leather",
+          "patch": "black"
+        }
+      },
+      "fabric": "performance",
+      "profile": "high",
+      "brim": "flat",
+      "perforation": "allbutfront",
+      "closure": "snap",
+      "size": "adult",
+      "stitchSize": "standard",
+      "seamRows": "double",
+      "brimRows": "5"
+    },
+    "hidden": false,
+    "updated": "2026-12-07T23:22:39.307Z"
+  },
+  {
+    "id": "the-billy",
+    "name": "Penguin",
+    "desc": "",
+    "price": 36,
+    "image": "assets/catalog/the-billy.png",
+    "design": {
+      "colors": {
+        "front": "white",
+        "sides": "black",
+        "uppers": "black",
+        "backPanels": "neon",
+        "brim": "neon",
+        "underbrim": "neon",
+        "button": "neon",
+        "stitching": "neon",
+        "lining": "black",
+        "strap": "black"
+      },
+      "deco": {},
+      "fabric": "ripstop",
+      "profile": "mid",
+      "brim": "curved",
+      "perforation": "back",
+      "closure": "flexfit",
+      "size": "lxl",
+      "stitchSize": "fine",
+      "seamRows": "single",
+      "brimRows": "5"
+    },
+    "hidden": false,
+    "updated": "2026-12-08T00:06:00.011Z"
+  },
+  {
+    "id": "hayden-hat",
+    "name": "Hayden Hat",
+    "desc": "",
+    "price": 34,
+    "image": "assets/catalog/hayden-hat.png",
+    "design": {
+      "colors": {
+        "front": "white",
+        "sides": "carolina",
+        "uppers": "carolina",
+        "backPanels": "white",
+        "brim": "carolina",
+        "underbrim": "navy",
+        "button": "white",
+        "stitching": "navy",
+        "lining": "navy",
+        "strap": "carolina"
+      },
+      "deco": {},
+      "fabric": "performance",
+      "profile": "high",
+      "brim": "curved",
+      "perforation": "allbutfront",
+      "closure": "flexfit",
+      "size": "lxl",
+      "stitchSize": "fine",
+      "seamRows": "single",
+      "brimRows": "3"
+    },
+    "hidden": false,
+    "updated": "2026-12-09T02:25:50.731Z"
+  }
+]

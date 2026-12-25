@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" width="1000" height="520">
+  <path d="M190 372 C 400 430, 650 410, 870 330" fill="none" stroke="#9a5a2e" stroke-width="22" stroke-linecap="round"/>
+  <path d="M200 372 C 400 426, 650 406, 862 334" fill="none" stroke="#f1ebe0" stroke-width="8" stroke-linecap="round"/>
+  <text x="500" y="300" text-anchor="middle" font-family="Yellowtail" font-size="200" fill="#f1ebe0" stroke="#9a5a2e" stroke-width="14" stroke-linejoin="round" paint-order="stroke fill">RusticPatch</text>
+  <text x="530" y="470" text-anchor="middle" font-family="Barlow Condensed" font-weight="800" font-size="40" letter-spacing="16" fill="#f1ebe0">DESIGNS</text>
+</svg>

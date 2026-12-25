@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shop · RusticPatch Designs</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600;700;800&family=Zilla+Slab:wght@600;700&family=DM+Serif+Display:ital@0;1&display=swap">
+  <link rel="icon" href="assets/brand/rp-monogram.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/site/site.css?v=20261213f">
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <a class="brand" href="index.html" aria-label="RusticPatch Designs home">
+        <img class="mark" src="assets/brand/rp-monogram.svg" alt="" width="34" height="49">
+        <span class="wordmark"><span class="name">RusticPatch</span><small>DESIGNS</small></span>
+      </a>
+      <nav>
+        <a href="shop.html" aria-current="page">Shop</a>
+        <a href="index.html#how">How it works</a>
+        <a href="index.html#finishes">Finishes</a>
+        <a href="index.html#teams">Teams</a>
+      </nav>
+      <a class="btn btn-accent btn-sm" href="design.html">Design yours</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="wrap">
+        <span class="eyebrow">The shop</span>
+        <h1>Ready-made caps</h1>
+        <p>Our favorite designs, ready to order. Buy one just as it is, or open it in the designer and make it yours.</p>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="wrap">
+        <div class="shop-grid" id="shop"></div>
+        <div class="empty" id="empty" hidden>
+          <span class="hand">New caps coming soon!</span>
+          In the meantime, you can design your own from scratch.
+          <div class="ctas" style="justify-content:center;margin-top:24px"><a class="btn btn-accent" href="design.html">Start designing &rarr;</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="foot-top">
+        <div class="foot-brand">
+          <div class="foot-logo"><img src="assets/brand/rp-monogram-light.svg" alt="" width="44" height="63"><span class="wordmark"><span class="name">RusticPatch</span><small>DESIGNS</small></span></div>
+          <p>Custom 7-panel performance caps, built your way.</p>
+        </div>
+        <nav class="foot-links" aria-label="Footer">
+          <div><b>Shop</b><a href="design.html">Design yours</a><a href="shop.html">Ready-made caps</a><a href="index.html#teams">Team orders</a></div>
+          <div><b>Learn</b><a href="index.html#how">How it works</a><a href="index.html#finishes">Logo finishes</a><a href="index.html#inside">Inside details</a></div>
+          <div><b>Help</b><span>hello@yourbrand.com</span><span>Free design proof on every order</span></div>
+        </nav>
+      </div>
+      <div class="foot-bottom">
+        <span>&copy; 2026 RusticPatch Designs</span>
+        <a class="admin-link" href="admin.html" hidden>Admin</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Shows every catalog hat that isn't hidden. Catalog hats are made on the admin page (admin.html).
+    const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+    const money = (n) => new Intl.NumberFormat(undefined, { style: 'currency', currency: 'USD' }).format(n);
+    fetch('assets/catalog/catalog.json', { cache: 'no-store' })
+      .then((r) => (r.ok ? r.json() : []))
+      .catch(() => [])
+      .then((list) => {
+        const items = list.filter((x) => !x.hidden);
+        document.getElementById('empty').hidden = items.length > 0;
+        document.getElementById('shop').innerHTML = items.map((x) => {
+          const id = encodeURIComponent(x.id);
+          return `
+            <article class="shop-card">
+              <a class="pic" href="design.html?item=${id}"><img src="${esc(x.image)}?v=${esc(x.updated)}" alt="${esc(x.name)}" loading="lazy"></a>
+              <div class="txt">
+                <div class="row"><h3>${esc(x.name)}</h3><span class="price">${money(x.price)}</span></div>
+                <p>${esc(x.desc)}</p>
+                <div class="btns">
+                  <a class="btn btn-accent" href="design.html?item=${id}&amp;buy">Buy</a>
+                  <a class="btn btn-line" href="design.html?item=${id}">Customize</a>
+                </div>
+              </div>
+            </article>`;
+        }).join('');
+      });
+  </script>
+  <script>
+    // The Admin link shows only on this laptop (localhost). TODO before going live on Shopify:
+    // remove this link and admin.html, and make catalog hats as Shopify products behind the Shopify login.
+    if (["localhost", "127.0.0.1"].includes(location.hostname)) document.querySelector(".admin-link").hidden = false;
+  </script>
+</body>
+</html>

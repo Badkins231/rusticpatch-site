@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 100" width="560" height="400">
+  <!-- RusticPatch "stitched ridge" mark: one stitched line forms the mountain peaks and runs out
+       through both sides of the patch, like a thread passing through it. -->
+  <defs>
+    <mask id="cut" maskUnits="userSpaceOnUse" x="0" y="0" width="140" height="100">
+      <rect width="140" height="100" fill="#fff"/>
+      <path d="M4 74 L46 36 L62 54 L82 24 L136 74" fill="none" stroke="#000" stroke-width="20" stroke-linejoin="round"/>
+    </mask>
+  </defs>
+  <rect x="16" y="8" width="108" height="84" rx="16" fill="none" stroke="#1e1b17" stroke-width="7" mask="url(#cut)"/>
+  <path d="M6 72 L46 36 L62 54 L82 24 L134 72" fill="none" stroke="#1e1b17" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 7"/>
+</svg>
